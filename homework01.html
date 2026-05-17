@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+body{
+    margin:0;
+    background-color: rgb(221, 222, 211);
+}
+.header{
+    background:#eaa5bb;
+    color:white;
+    text-align:center;
+    padding:5px;
+    padding-bottom: 1px;
+    border-radius: 0px 0px 10px 10px;
+    font-family:sans-serif;
+}
+.section{
+    background-color: white;
+    margin: 30px;
+    padding: 20px;
+    border-radius: 10px;
+    font-family: sans-serif;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+    
+}
+img{
+    width: 200px;
+    height: 200px;
+    border-radius: 10px;
+}
+table{
+      width: 100%;
+      text-align:center;
+      border-collapse: collapse;
+     
+}
+th{
+    background-color: #66a5c6;
+}
+table,th,td{
+    border: 1px solid rgb(222, 222, 222);
+    padding: 5px;
+}
+th{
+    background:#85c8c9;
+    color:white;
+}
+form{
+    margin:auto;
+    width:400px;
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    
+}
+
+input,
+select,
+textarea{
+    width:100%;
+    padding:10px;
+    margin-top:5px;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+input[type="radio"],
+input[type="checkbox"]{
+    width:auto;
+}
+
+input[type="submit"],
+input[type="reset"]{
+    width:auto;
+    padding:10px 20px;
+    background:#6296e0;
+    color:white;
+    border:none;
+    cursor:pointer;
+    margin-right:10px;
+}
+.red{
+    color: red;
+}
+input[type="submit"]:hover,
+input[type="reset"]:hover{
+    background:rgb(3, 132, 238);
+    color:white;
+}
+
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h2>Student Practice Webpage</h2>
+        <h6>HTML + CSS Practice(Forms + Table Advanced)</h6>
+    </div>
+    <div class="section">
+        <h2>Image section</h2>
+        <img src="https://i.pinimg.com/736x/16/2f/64/162f64005b28e207254998607350c274.jpg" alt="japan vide">
+    </div>
+    <div class="section">
+        <h2>Advanced Table</h2>
+        <table cellspacing="8" cellrow>
+            <tr>
+                <th rowspan="2">Name</th>
+                <th colspan="2">Scores</th>
+                <th rowspan="2 ">Grade</th>
+            </tr>
+            <tr>
+                <th>Math</th>
+                <th>CS</th>
+            </tr>
+            <tr>
+                <td>Alice</td>
+                <td>90</td>
+                <td>95</td>
+                <td>A</td>
+            </tr>
+            <tr>
+                <td>Bob</td>
+                <td>80</td>
+                <td>85</td>
+                <td>B</td>
+            </tr>
+        </table>
+    </div>
+    <div class="section">
+        <form action="https://formsubmit.co/bothavy8" method="post">
+            <h2 class="font">Form 1: Basic Form</h2>
+            <div class="form-row">
+                <label for="name" id="style">Name  <span class="red">*</span></label> <br>
+                <input type="text" required id="name" name="name" >
+            </div>
+            <br>
+            <div class="form-row">
+                <label for="email">Email<span class="red">*</span></label> <br>
+                <input type="email" required id="email" name="email" >
+            </div>
+            <br>
+            <div class="form-row">
+                <label for="pw">Password<span class="red">*</span></label> <br>
+                <input type="password" required id="pw" name="pw" >
+            </div>
+            <br>
+            <div class="form-row">
+                <label for="file">Upload file  </label> <br>
+                <input type="file" placeholder="no file choosen" >
+            </div>
+            <br>
+            <span class="form-row"> 
+                <input type="submit" value="Submit">
+                <input type="reset" value="Reset">
+            </span>
+            </form>
+        </form>
+    </div>
+    <div class="section">
+        <form action="https://formsubmit.co/bothavy8" method="post">
+            <h2 class="font">Form 2: Survey Form</h2>
+            <div class="form-row">
+                <label>Choose Course <span class="red">*</span></label>
+                <select required>
+                <option value="">-- Select --</option>
+                <option>HTML</option>
+                <option>CSS</option>
+                <option>JavaScript</option>
+                </select>
+            </div>
+            <br>
+            <div class="form-row">
+                <label for="Gender">Gender</label><br>
+                <input type="radio" id="male" name="Gender" value="Gender" >
+                <label for="male">Male</label>
+                <input type="radio" id="female" name="Gender" value="Gender" >
+                <label for="female">Female</label>
+            </div>
+            <br>
+            <div class="form-row">
+                <label for="Skill">Skills </label><br>
+                <input type="checkbox" id="html" name="Skill" value="Skill" >
+                <label for="html">HTML</label>
+                <input type="checkbox" id="css" name="Skill" value="Skill" >
+                <label for="css">CSS</label>
+                <input type="checkbox" id="js" name="Skill" value="Skill" >
+                <label for="other">JS</label>
+            </div>
+            <br>
+        
+            <div class="form-row">
+                <label for="ph">Phone<span class="red">*</span></label> <br>
+                <input type="text" required id="ph" name="ph" >
+            </div>
+            <br>
+            <span class="form-row">
+                <label for="Contact-message">Message:</label>
+                <textarea id="Contact" name="message"  rows="5" cols="50"></textarea>
+            </span>
+            <br>
+            <br>
+            <span class="form-row"> 
+                <input type="submit" value="Send">
+            </span>
+            </form>
+    </div>
+</body>
+</html>
